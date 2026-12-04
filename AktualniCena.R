@@ -12,7 +12,7 @@ if (!nzchar(api_key)) {
 # puvodni akcie
 # --------------------------------
 stock_tickers <- c(
-  "ABBV","ADM","RIO","AES","AMCR","KO","CVS","DVN",
+  "ABBV","ADM","RIO","AMCR","KO","CVS","DVN",
   "DX","BEN","MBG.DE","OMV.VI","PK","PFE","O","SVC",
   "TGT","VZ","VOW3.DE","BNP.PA","0291.HK","CSG.AS","PEN.PR",
   "SOBA.DE"   # AT&T Inc, nemecky listing v EUR
@@ -54,7 +54,6 @@ name_map <- c(
   "ABBV"    = "AbbVie",
   "ADM"     = "Admiral Group PLC",
   "RIO"     = "ADR on Rio Tinto",
-  "AES"     = "AES Corp",
   "AMCR"    = "Amcor",
   "KO"      = "Coca-Cola",
   "CVS"     = "CVS Health",
@@ -103,7 +102,6 @@ isin_map <- c(
   "ABBV"    = NA,
   "ADM"     = NA,
   "RIO"     = NA,
-  "AES"     = NA,
   "AMCR"    = NA,
   "KO"      = NA,
   "CVS"     = NA,
@@ -152,7 +150,6 @@ currency_map <- c(
   "ABBV"    = "USD",
   "ADM"     = "GBP",
   "RIO"     = "USD",
-  "AES"     = "USD",
   "AMCR"    = "USD",
   "KO"      = "USD",
   "CVS"     = "USD",
@@ -201,7 +198,6 @@ td_symbol_map <- c(
   "ABBV"    = "ABBV",
   "ADM"     = "ADM.L",
   "RIO"     = "RIO",
-  "AES"     = "AES",
   "AMCR"    = "AMCR",
   "KO"      = "KO",
   "CVS"     = "CVS",
@@ -249,7 +245,6 @@ yahoo_symbol_map <- c(
   "ABBV"    = "ABBV",
   "ADM"     = "ADM.L",
   "RIO"     = "RIO",
-  "AES"     = "AES",
   "AMCR"    = "AMCR",
   "KO"      = "KO",
   "CVS"     = "CVS",
